@@ -13,6 +13,7 @@
 </div>
 
 ---
+<img width="1910" height="1077" alt="Screenshot 2026-08-01 075814" src="https://github.com/user-attachments/assets/f29f657b-af92-4a1a-bbcc-ef7c736fcbec" />
 
 ## 📌 Project Overview
 
