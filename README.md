@@ -41,17 +41,20 @@ This project is a **portfolio-grade Power BI dashboard** built on the publicly a
 
 ## 📊 Dashboard Screenshots
 
-> *(Export visuals from Power BI as PNG and place them in the `screenshots/` folder.  
-> Then update the paths below to display them here.)*
+### Full Dashboard Overview
+![Full Netflix Power BI Dashboard](screenshots/full_dashboard.png)
 
-| Visual | Description |
-|--------|-------------|
-| `screenshots/kpi_cards.png` | 4 KPI cards — Total Titles, Ratings, Genres, Locations |
-| `screenshots/genre_chart.png` | Genre by Total Titles (horizontal bar) |
-| `screenshots/type_split.png` | TV Shows vs Movies (donut chart) |
-| `screenshots/ratings_chart.png` | Ratings by Total Titles (bar chart) |
-| `screenshots/top_countries.png` | Top 10 Countries (map / grouped bar) |
-| `screenshots/release_trend.png` | Release Year Trend (line / area chart) |
+### KPI Cards — At-a-Glance Metrics
+![KPI Cards — Total Titles, Ratings, Genres, Locations](screenshots/kpi_cards.png)
+
+### Genre Distribution & Ratings Breakdown
+![Genre by Total Titles and Ratings by Total Titles](screenshots/genre_ratings.png)
+
+### Top 10 Countries & Release Year Trend
+![Top 10 Countries by Content and Release Year Trend](screenshots/countries_trend.png)
+
+### Movies vs TV Shows Split
+![Movies vs TV Shows Donut Chart](screenshots/type_split.png)
 
 ---
 
