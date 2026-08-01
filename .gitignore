@@ -1,0 +1,12 @@
+# Byte-Order Marks and temporary Power BI files
+*.bak
+~$*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
